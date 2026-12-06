@@ -1,7 +1,36 @@
 {
  "Schema": 1,
- "Generated": "2026-10-18T23:46:21Z",
+ "Generated": "2026-12-06T07:18:03Z",
  "Items": [
+  {
+   "Id": "fx-24",
+   "Kind": "dash",
+   "Name": "FX 24",
+   "Author": "FX Unleashed",
+   "Description": "Endurance dash for Le Mans Ultimate at 60 frames a second: revs, gear, delta and lap times always there, four pages for the race around you, the stint (fuel, virtual energy), tyres and the car.",
+   "Version": "1.0.0",
+   "Games": [
+    "LMU"
+   ],
+   "Cars": [],
+   "Tags": [
+    "endurance",
+    "60fps",
+    "pages",
+    "fuel",
+    "tyres"
+   ],
+   "License": "CC-BY-4.0",
+   "Created": "2026-12-06",
+   "Updated": "2026-12-06",
+   "FormatVersion": 3,
+   "MinPlugin": "0.8.0",
+   "BytesStatic": 6321,
+   "BytesPerSecond": 5391,
+   "Sha256": "8de8f1229d88f7d48b43c8849017d60307de326afb3bf69642cd6dba259dce8f",
+   "DashUrl": "dashes/fx-24/dash.json",
+   "PreviewUrl": "dashes/fx-24/preview.png"
+  },
   {
    "Id": "lmgt3-mercedes-amg-gt3",
    "Kind": "dash",

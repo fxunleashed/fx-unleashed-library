@@ -3,26 +3,17 @@
   "Kind": "dash",
   "Name": "TrackThirtyTwo Endurance (iRacing)",
   "Author": "Joao",
-  "Description": "The TrackThirtyTwo Endurance dashboard for iRacing, converted for the FX Pro by Joao from TrackThirtyTwo's SimHub dash. Two pages (Next page flips them): Fuel (fuel left, fuel time, estimated laps, average and last-lap fuel, refuel) and Tyres (pressures, brake temperatures and wear for all four wheels, compound). Needs the free TrackThirtyTwo plugin installed and enabled in SimHub (https://www.trackthirtytwo.com/downloads): without it the gaps, class, iRating, position gained and the Tyres page show \"--\". TC, ABS, MAP and brake bias come from ATSR-Hub. Not identical to the original: parts the FX Pro screen can't draw are adapted or left out. Known limit: tyre temperatures update only when you enter the pits (iRacing reports them there). Runs best with the screen's RAM drive (Wheel tab).",
+  "Description": "The TrackThirtyTwo Endurance dashboard for iRacing, converted for the FX Pro by Joao. Two pages: Fuel and Tyres.",
   "Version": "1.0.0",
-  "Games": [
-    "iRacing"
-  ],
+  "Games": [],
   "Cars": [],
-  "Tags": [
-    "iracing",
-    "endurance",
-    "trackthirtytwo",
-    "fuel",
-    "tyres"
-  ],
-  "License": "Converted work, rights with the original author",
-  "Source": "TrackThirtyTwo Ltd's SimHub dash \"TrackThirtyTwo Endurance Dashboard\", https://www.trackthirtytwo.com",
-  "Created": "2026-12-08",
-  "Updated": "2026-12-08",
+  "Tags": [],
+  "License": "CC-BY-4.0",
+  "Created": "2026-12-09",
+  "Updated": "2026-12-09",
   "FormatVersion": 3,
-  "MinPlugin": "0.8.0",
-  "BytesStatic": 106726,
-  "BytesPerSecond": 7980,
-  "Sha256": "f27279931ea3eeaf7bebfc709528a78dfdcf87858fc659363db7f572c7327de0"
+  "MinPlugin": "0.3.0-beta.1",
+  "BytesStatic": 100800,
+  "BytesPerSecond": 19843,
+  "Sha256": "a791fc801647af979ba459b5864542d6f4fd99edb548951f0cf71a1d2a2a7216"
 }

@@ -1,6 +1,6 @@
 {
  "Schema": 1,
- "Generated": "2026-12-09T03:15:14Z",
+ "Generated": "2026-12-09T22:42:04Z",
  "Items": [
   {
    "Id": "trackthirtytwo-endurance-iracing",
@@ -8,7 +8,7 @@
    "Name": "TrackThirtyTwo Endurance (iRacing)",
    "Author": "Joao",
    "Description": "The TrackThirtyTwo Endurance dashboard for iRacing, converted for the FX Pro by Joao. Two pages: Fuel and Tyres.",
-   "Version": "1.0.0",
+   "Version": "1.0.2",
    "Games": [],
    "Cars": [],
    "Tags": [],
@@ -19,9 +19,9 @@
    "Updated": "2026-12-09",
    "FormatVersion": 3,
    "MinPlugin": "0.6.0",
-   "BytesStatic": 100800,
-   "BytesPerSecond": 19843,
-   "Sha256": "cf3da3582d408b64d90cd937813b9226dd826f6fe5ad79905be2fa235eb7e918",
+   "BytesStatic": 127440,
+   "BytesPerSecond": 186,
+   "Sha256": "0acad686925b64c3f358e2e5e25460260f42e963eb5a497d902658a278d5cc0a",
    "HasScript": true,
    "DashUrl": "dashes/trackthirtytwo-endurance-iracing/dash.json",
    "PreviewUrl": "dashes/trackthirtytwo-endurance-iracing/preview.png"

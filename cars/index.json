@@ -11,11 +11,11 @@
   },
   "iracing": {
    "file": "cars/iracing.json",
-   "sha256": "d01d3dfebd6eda1c5b11091c30b553f346b738edff8181344ab0bc4d289eaa53",
-   "count": 187,
+   "sha256": "cc1f18ec475328ca1c597f556ba1589ba076c693de3a03d2bf61418fab5fbd6c",
+   "count": 188,
    "simhubGame": "IRacing",
-   "gameVersion": "2026.10.01.01",
-   "updated": "2026-10-14T04:25:05+00:00"
+   "gameVersion": "2026.12.08.01",
+   "updated": "2026-12-10T02:13:23+00:00"
   }
  }
 }

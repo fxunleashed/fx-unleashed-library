@@ -1,6 +1,6 @@
 {
  "Schema": 1,
- "Generated": "2026-12-13T05:49:39Z",
+ "Generated": "2026-12-13T06:46:18Z",
  "Items": [
   {
    "Id": "super-formula-sf23",
@@ -29,6 +29,33 @@
    "HasScript": true,
    "DashUrl": "dashes/super-formula-sf23/dash.json",
    "PreviewUrl": "dashes/super-formula-sf23/preview.png"
+  },
+  {
+   "Id": "ligier-lmp3",
+   "Kind": "dash",
+   "Name": "Ligier LMP3",
+   "Author": "Unknown",
+   "Description": "Rebuilt for the FX Pro by FX Unleashed from the SimHub dash \"LMP3\" (its author is not named in it). For any sim; a value the game does not report shows \"-\". Its own screens for the pit limiter and the ignition off. Units follow SimHub's settings.",
+   "Version": "1.0.0",
+   "Games": [],
+   "Cars": [],
+   "Tags": [
+    "lmp3",
+    "ligier",
+    "60fps",
+    "multi-sim"
+   ],
+   "License": "Converted work, rights with the original author",
+   "Source": "SimHub dash \"LMP3\" (LMP3.simhubdash); its author is not known",
+   "Created": "2026-12-13",
+   "Updated": "2026-12-13",
+   "FormatVersion": 2,
+   "MinPlugin": "0.8.0",
+   "BytesStatic": 0,
+   "BytesPerSecond": 4049,
+   "Sha256": "9002bbaf9b062f0ae81f9bad3df59302e281c4addf6d22e1145d351f373c0ffc",
+   "DashUrl": "dashes/ligier-lmp3/dash.json",
+   "PreviewUrl": "dashes/ligier-lmp3/preview.png"
   },
   {
    "Id": "ktm-x-bow-gt2",

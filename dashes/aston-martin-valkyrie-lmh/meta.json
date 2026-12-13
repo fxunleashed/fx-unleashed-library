@@ -1,0 +1,26 @@
+{
+  "Id": "aston-martin-valkyrie-lmh",
+  "Kind": "dash",
+  "Name": "Aston Martin Valkyrie LMH",
+  "Author": "EpicShrek",
+  "Description": "Rebuilt for the FX Pro by FX Unleashed from EpicShrek's SimHub dash. For any sim; a value the game does not report shows \"-\". The TC presets, the hybrid map and the anti-roll bars are iRacing data. The centre turns orange with the engine off and green with the pit limiter on, with a pit lane timer.",
+  "Version": "1.0.0",
+  "Games": [],
+  "Cars": [],
+  "Tags": [
+    "lmh",
+    "hypercar",
+    "aston-martin",
+    "60fps",
+    "multi-sim"
+  ],
+  "License": "Converted work, rights with the original author",
+  "Source": "SimHub dash \"Aston Martin Valkyrie LMH\" by EpicShrek",
+  "Created": "2026-12-13",
+  "Updated": "2026-12-13",
+  "FormatVersion": 2,
+  "MinPlugin": "0.8.0",
+  "BytesStatic": 0,
+  "BytesPerSecond": 4756,
+  "Sha256": "c40ae78ca87351b7371745615458b1dae75a998e97ed85c6abfc6605edb68c2b"
+}

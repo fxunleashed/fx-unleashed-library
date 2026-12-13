@@ -1,6 +1,6 @@
 {
  "Schema": 1,
- "Generated": "2026-12-13T05:47:32Z",
+ "Generated": "2026-12-13T05:49:39Z",
  "Items": [
   {
    "Id": "super-formula-sf23",
@@ -57,6 +57,33 @@
    "Sha256": "537bf1f3575637c9379eb7accd120ce1fa764d4cc81ea24b24ec88fd2770f3d9",
    "DashUrl": "dashes/ktm-x-bow-gt2/dash.json",
    "PreviewUrl": "dashes/ktm-x-bow-gt2/preview.png"
+  },
+  {
+   "Id": "honda-civic-type-r-tcr",
+   "Kind": "dash",
+   "Name": "Honda Civic Type R TCR",
+   "Author": "Sergio Lucas",
+   "Description": "Rebuilt for the FX Pro by FX Unleashed from Sergio Lucas' SimHub dash \"Honda Civic Type R TCR\". For any sim; a value the game does not report shows \"-\". Rev scale to 8000 rpm, or to 10000 or 16000 in cars that rev higher. LAP TIME is the last lap; gain / loss against the session's best, green box = faster, red = slower.",
+   "Version": "1.0.0",
+   "Games": [],
+   "Cars": [],
+   "Tags": [
+    "tcr",
+    "honda",
+    "60fps",
+    "multi-sim"
+   ],
+   "License": "Converted work, rights with the original author",
+   "Source": "SimHub dash \"Honda Civic Type R TCR\" by Sergio Lucas",
+   "Created": "2026-12-13",
+   "Updated": "2026-12-13",
+   "FormatVersion": 2,
+   "MinPlugin": "0.8.0",
+   "BytesStatic": 45993,
+   "BytesPerSecond": 2432,
+   "Sha256": "6bd014fcf4bcf1cb58dd9cafb5aee748f86ac58d5f713209feeb5dbee108aede",
+   "DashUrl": "dashes/honda-civic-type-r-tcr/dash.json",
+   "PreviewUrl": "dashes/honda-civic-type-r-tcr/preview.png"
   },
   {
    "Id": "trackthirtytwo-endurance-iracing",

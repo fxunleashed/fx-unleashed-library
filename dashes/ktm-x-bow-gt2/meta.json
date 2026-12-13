@@ -1,0 +1,26 @@
+{
+  "Id": "ktm-x-bow-gt2",
+  "Kind": "dash",
+  "Name": "KTM X-BOW GT2",
+  "Author": "Lamatry",
+  "Description": "Rebuilt for the FX Pro by FX Unleashed from Lamatry's SimHub dash \"KTM X-BOW GT2 Dashboard SimHub\" (overtake.gg). For any sim; a value the game does not report shows \"-\". Race 1: lap times, fuel used, TC, ABS, temperatures. Race 2: tyres. Next page flips them. Scale and revs to 8000 rpm.",
+  "Version": "1.0.0",
+  "Games": [],
+  "Cars": [],
+  "Tags": [
+    "gt2",
+    "ktm",
+    "60fps",
+    "pages",
+    "multi-sim"
+  ],
+  "License": "Converted work, rights with the original author",
+  "Source": "SimHub dash \"KTM X-BOW GT2 Dashboard SimHub\" by Lamatry, https://www.overtake.gg/threads/ktm-x-bow-gt2-dashboard-simhub.297745/",
+  "Created": "2026-12-13",
+  "Updated": "2026-12-13",
+  "FormatVersion": 3,
+  "MinPlugin": "0.8.0",
+  "BytesStatic": 52827,
+  "BytesPerSecond": 4783,
+  "Sha256": "537bf1f3575637c9379eb7accd120ce1fa764d4cc81ea24b24ec88fd2770f3d9"
+}

@@ -1,0 +1,25 @@
+{
+  "Id": "super-formula-sf23",
+  "Kind": "dash",
+  "Name": "Super Formula SF23",
+  "Author": "Maverick_1707 (probably)",
+  "Description": "Rebuilt for the FX Pro by FX Unleashed from the SimHub dash \"Super Formula SF23\" for iRacing. R1: water temperature, oil pressure, lap times. R2: overtake time left and recharge. R3: tyre pressures. R4: inner tyre temperatures. Next page flips them. Overtake and throttle shape are iRacing data; a value a game does not report shows \"-\".",
+  "Version": "1.0.0",
+  "Games": [],
+  "Cars": [],
+  "Tags": [
+    "super-formula",
+    "iracing",
+    "pages",
+    "multi-sim"
+  ],
+  "License": "Converted work, rights with the original author",
+  "Source": "SimHub dash \"Super Formula SF23\" (iRacing), author not confirmed: probably Maverick_1707, https://www.overtake.gg/downloads/super-formula-sf23-dashboard.72894/",
+  "Created": "2026-12-13",
+  "Updated": "2026-12-13",
+  "FormatVersion": 3,
+  "MinPlugin": "0.8.0",
+  "BytesStatic": 6437,
+  "BytesPerSecond": 2336,
+  "Sha256": "bab57fe89d34bc174606cc318c06f8c31b8765f5365f59e10ed3af60c250f5be"
+}

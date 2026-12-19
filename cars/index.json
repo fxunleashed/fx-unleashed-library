@@ -3,11 +3,11 @@
  "games": {
   "ams2": {
    "file": "cars/ams2.json",
-   "sha256": "45506fbf0731e5d5f818979f6c7a19f7d02f06dd11ac1a3ea4ee035c02ff631d",
-   "count": 466,
+   "sha256": "dabc049cbe3e0ea9d73bd8ded361fead8a584e6b0461f06e2398efef2fe95b1c",
+   "count": 625,
    "simhubGame": "Automobilista2",
    "gameVersion": "1.7.0.25",
-   "updated": "2026-12-19T21:01:12+00:00"
+   "updated": "2026-12-19T21:07:15+00:00"
   },
   "iracing": {
    "file": "cars/iracing.json",

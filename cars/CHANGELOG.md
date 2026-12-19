@@ -4,6 +4,62 @@ Newest first. Written by the extraction tools on every update.
 
 ## AMS2 1.7.0.25 (update, 2026-12-19)
 
+**Added (159):** Acura ARX-06, Acura ARX-06 - Low Downforce, Alfa Romeo 155 TS, Audi A4 DTM, Audi A4 TC, BMW 318i TC, Brabham Alpha Romeo BT46B, Ford GT40 MkI, Formula 2K SC, Formula Classic Gen1 Model1 - High Downforce, Formula Classic Gen1 Model2 - High Downforce, Formula Classic Gen2 Model1 - High Downforce, Formula Classic Gen2 Model2 - High Downforce, Formula Classic Gen2 Model3 - High Downforce, Formula Classic Gen3 Model1 - High Downforce, Formula Classic Gen3 Model2 - High Downforce, Formula Classic Gen3 Model3 - High Downforce, Formula Classic Gen3 Model4 - High Downforce, Formula Classic Gen4 Model1 - High Downforce, Formula Classic Gen4 Model2 - High Downforce, Formula Classic Gen4 Model4, Formula Classic Gen4 Model4 - High Downforce, Formula Classic Gen4 Model4 - Low Downforce, Formula Classic Gen5 Model1, Formula Classic Gen5 Model1 - High Downforce, Formula Classic Gen5 Model1 - Low Downforce, Formula Classic Gen5 Model2, Formula Classic Gen5 Model2 - High Downforce, Formula Classic Gen5 Model2 - Low Downforce, Formula Classic Gen5 Model3, Formula Classic Gen5 Model3 - High Downforce, Formula Classic Gen5 Model3 - Low Downforce, Formula Edge Model1, Formula Edge Model1 - High Downforce, Formula Edge Model1 - Low Downforce, Formula Edge Model2, Formula Edge Model2 - High Downforce, Formula Edge Model2 - Low Downforce, Formula Edge Model3, Formula Edge Model3 - High Downforce, Formula Edge Model3 - Low Downforce, Formula HiTech Gen1 Model1 - High Downforce, Formula HiTech Gen1 Model2 - High Downforce, Formula HiTech Gen1 Model3 - High Downforce, Formula HiTech Gen1 Model4 - High Downforce, Formula HiTech Gen2 Model1 - High Downforce, Formula HiTech Gen2 Model2 - High Downforce, Formula HiTech Gen2 Model3 - High Downforce, Formula Retro Gen1 Model1, Formula Retro Gen1 Model2, Formula Retro Gen2 Model1, Formula Retro Gen3 DFY - High Downforce, Formula Retro Gen3 Turbo - High Downforce, Formula USA 2023 - High Downforce, Formula Ultimate Hybrid Gen1, Formula Ultimate Hybrid Gen1 - High Downforce, Formula Ultimate Hybrid Gen1 - Low Downforce, Formula Ultimate Hybrid Gen2 - High Downforce, Formula Ultimate Hybrid Gen3 - High Downforce, Formula V10 Gen1 - High Downforce, Formula V10 Gen2 (B), Formula V10 Gen2 (B) - High Downforce, Formula V10 Gen2 (B) - Low Downforce, Formula V10 Gen2 (M), Formula V10 Gen2 (M) - High Downforce, Formula V10 Gen2 (M) - Low Downforce, Formula V10 Gen3 Model1 (B), Formula V10 Gen3 Model1 (B) - High Downforce, Formula V10 Gen3 Model1 (B) - Low Downforce, Formula V10 Gen3 Model1 (M), Formula V10 Gen3 Model1 (M) - High Downforce, Formula V10 Gen3 Model1 (M) - Low Downforce, Formula V8 Gen1 Model1 (B), Formula V8 Gen1 Model1 (B) - High Downforce, Formula V8 Gen1 Model1 (B) - Low Downforce, Formula V8 Gen1 Model1 (M), Formula V8 Gen1 Model1 (M) - High Downforce, Formula V8 Gen1 Model1 (M) - Low Downforce, Formula V8 Gen2 Model1, Formula V8 Gen2 Model1 - High Downforce, Formula V8 Gen2 Model1 - Low Downforce, Formula V8 Gen3 - High Downforce, Genesis GMR 001, Genesis GMR 001 - Low Downforce, Gillet Vertigo Streiff, Gillet Vertigo Streiff - Low Downforce, Lancia Beta Montecarlo, Lancia Beta Montecarlo - Low Downforce, Lexus RC F GT3, Lexus RC F GT3 - Low Downforce, Lister Storm GTM, Lister Storm GTM - Low Downforce, Lola B2K00 Ford-Cosworth - High Downforce, Lola B2K00 Mercedes-Benz - High Downforce, Lola B2K00 Toyota - High Downforce, Lola T70 MkII, Lola T70 MkIII, Lola T95/00 Ford-Cosworth - High Downforce, Lola T95/00 Mercedes-Benz - High Downforce, Lola T98/00 Ford-Cosworth - High Downforce, Lotus Renault 98T - High Downforce, Maserati GranSport Trofeo, Maserati Tipo61, McLaren Cosworth MP4/1C - High Downforce, McLaren Cosworth MP4/8 - High Downforce, McLaren Honda MP4/4 - High Downforce, McLaren Honda MP4/5 - High Downforce, McLaren Honda MP4/5 - Low Downforce, McLaren Honda MP4/5B - High Downforce, McLaren Honda MP4/6 - High Downforce, McLaren Honda MP4/7A - High Downforce, McLaren MP4/16, McLaren MP4/16 - High Downforce, McLaren MP4/16 - Low Downforce, McLaren MP4/20, McLaren MP4/20 - High Downforce, McLaren MP4/20 - Low Downforce, McLaren MP4/23, McLaren MP4/23 - High Downforce, McLaren MP4/23 - Low Downforce, McLaren Mercedes MP4/12 - High Downforce, McLaren Mercedes MP4/12 - Low Downforce, Milano GT55, Milano GT55 - Low Downforce, Milano M52, Panoz Esperante GTLM, Panoz Esperante GTLM - Low Downforce, Panoz Esperante GTR-1, Panoz Esperante GTR-1 - Low Downforce, Peugeot 9X8 Evo, Peugeot 9X8 Evo - Low Downforce, Porsche 917LH, Renault R25, Renault R25 - High Downforce, Renault R25 - Low Downforce, Renault R26, Renault R26 - High Downforce, Renault R26 - Low Downforce, Renault R28, Renault R28 - High Downforce, Renault R28 - Low Downforce, Reynard 2Ki Ford-Cosworth - High Downforce, Reynard 2Ki Honda - High Downforce, Reynard 2Ki Mercedes-Benz - High Downforce, Reynard 2Ki Toyota - High Downforce, Reynard 95i Ford-Cosworth - High Downforce, Reynard 95i Honda - High Downforce, Reynard 95i Mercedes-Benz - High Downforce, Reynard 98i Ford-Cosworth - High Downforce, Reynard 98i Honda - High Downforce, Reynard 98i Mercedes-Benz - High Downforce, Reynard 98i Toyota - High Downforce, Saleen S7-R GT1, Saleen S7-R GT1 - Low Downforce, Spyker C8 Spyder GT2-R, Spyker C8 Spyder GT2-R - Low Downforce, Swift 009c Ford-Cosworth - High Downforce, TVR Tuscan T400R GT2, TVR Tuscan T400R GT2 - Low Downforce
+
+**No longer found (12):** Brabham Alfa Romeo BT46B, Formula Retro Gen2, Formula Retro V12, Formula Retro V8, Formula V10 Gen2, Formula V10 Gen2 - Low Downforce, Formula V10 Gen3, Formula V10 Gen3 - Low Downforce, Formula V8 Gen1, Formula V8 Gen1 - Low Downforce, Formula V8 Gen2, Formula V8 Gen2 - Low Downforce
+
+**Changed (48):**
+- Aston Martin DB11 Racing: rev
+- Brabham BMW BT52: aliases ["Brabham_BT52"] → ["Formula Retro Gen3 Model2", "Brabham_BT52", "Formula Retro Gen3 Model2 - High Downfor...
+- Brabham BT26A: aliases ["Repco Brabham BT26"] → ["Formula Vintage Gen2 Model4", "Repco Brabham BT26"]
+- Brabham BT44: aliases [] → ["Formula Retro Gen1 Model3"]
+- Brabham Cosworth BT49: aliases ["Brabham_BT49"] → ["Formula Retro Gen2 Model4", "Brabham_BT49"]
+- Dallara SP1: rev
+- Dallara SP1 - Low Downforce: rev
+- Formula Classic Gen1 Model1: dash "no-lights" → "tacho"
+- Formula Classic Gen1 Model2: dash "no-lights" → "tacho"
+- Formula Classic Gen2 Model1: dash "no-lights" → "tacho"
+- Formula Classic Gen2 Model1 - Low Downforce: dash "no-lights" → "tacho"
+- Formula Classic Gen2 Model2: dash "no-lights" → "tacho"
+- Formula Classic Gen2 Model2 - Low Downforce: dash "no-lights" → "no-cockpit"
+- Formula Classic Gen2 Model3: dash "no-lights" → "tacho"
+- Formula Classic Gen2 Model3 - Low Downforce: dash "no-lights" → "no-cockpit"
+- Formula Classic Gen3 Model1: dash "no-lights" → "tacho"
+- Formula Classic Gen3 Model1 - Low Downforce: dash "no-lights" → "tacho"
+- Formula Classic Gen3 Model2: dash "no-lights" → "tacho"
+- Formula Classic Gen3 Model2 - Low Downforce: dash "no-lights" → "tacho"
+- Formula Classic Gen3 Model3: dash "no-lights" → "tacho"
+- Formula Classic Gen3 Model3 - Low Downforce: dash "no-lights" → "tacho"
+- Formula Classic Gen3 Model4: dash "no-lights" → "tacho"
+- Formula Classic Gen3 Model4 - Low Downforce: dash "no-lights" → "tacho"
+- Formula Classic Gen4 Model1: year 1991 → 1986; dash "no-lights" → "tacho"
+- Formula Classic Gen4 Model1 - Low Downforce: year 1991 → 1986; dash "no-lights" → "tacho"
+- Formula Classic Gen4 Model2: year 1992 → 1986; dash "no-lights" → "tacho"
+- Formula Classic Gen4 Model2 - Low Downforce: year 1992 → 1986; dash "no-lights" → "tacho"
+- Formula Classic Gen4 Model3: year 1992 → 1986; dash "no-lights" → "tacho"
+- Formula Classic Gen4 Model3 - Low Downforce: year 1992 → 1986; dash "no-dash" → "tacho"
+- Jaguar F-Type SVR Racing: rev
+- Lamborghini Revuelto: dash "shift-lights" → "tacho"; rev
+- Lotus 49C: aliases ["Lotus_49C"] → ["Formula Vintage Gen2 Model3", "Lotus_49C"]
+- Lotus 72E: aliases ["Lotus_72E"] → ["Formula Retro Gen1 Model4", "Lotus_72E"]
+- Lotus 79: aliases ["Lotus_79"] → ["Formula Retro Gen2 Model2", "Lotus_79"]
+- Lotus Renault 98T: aliases ["Lotus_98T"] → ["Formula Classic Gen1 Model3", "Lotus_98T"]; dash "no-lights" → "tacho"
+- Maserati MC12 GT1: rev
+- Maserati MC12 GT1 - Low Downforce: rev
+- McLaren F1 GTR: rev
+- McLaren F1 GTR - Low Downforce: rev
+- McLaren Honda MP4/5: classId "Mclaren_MP46" → "F-Classic_Gen3"
+- McLaren Honda MP4/5B: classId "F-Classic_Gen3" → "F-Classic_Gen4"
+- McLaren Honda MP4/5B - Low Downforce: classId "F-Classic_Gen3_LD" → "F-Classic_Gen4_LD"
+- McLaren Honda MP4/6: classId "F-Classic_Gen4" → "F-Classic_Gen5"
+- McLaren Honda MP4/6 - Low Downforce: classId "F-Classic_Gen4_LD" → "F-Classic_Gen5_LD"
+- McLaren Mercedes MP4/12: aliases ["McLaren_MP4_12", "McLaren_MP4_12_LD"] → ["McLaren_MP4_12"]
+- Mitsubishi Lancer Evo10 RX: rev
+- Porsche 911 GT1-98: rev
+- Porsche 911 GT1-98 - Low Downforce: rev
+
+## AMS2 1.7.0.25 (update, 2026-12-19)
+
 **Changed (61):**
 - Aston Martin DB11 Racing: rev
 - Aston Martin DBR9: rev; limiter

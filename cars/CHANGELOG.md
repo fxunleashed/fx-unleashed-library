@@ -2,6 +2,71 @@
 
 Newest first. Written by the extraction tools on every update.
 
+## AMS2 1.7.0.25 (update, 2026-12-19)
+
+**Changed (61):**
+- Aston Martin DB11 Racing: rev
+- Aston Martin DBR9: rev; limiter
+- Aston Martin DBR9 - Low Downforce: rev; limiter
+- Aston Martin Valkyrie Hypercar: rev
+- Aston Martin Valkyrie Hypercar - Low Downforce: rev
+- Aston Martin Vantage GT3 Evo: rev
+- Aston Martin Vantage GT3 Evo - Low Downforce: rev
+- Aston Martin Vantage GTE: rev
+- Aston Martin Vantage GTE - Low Downforce: rev
+- Audi R8 LMS GT3 evo II: rev
+- Audi R8 LMS GT3 evo II - Low Downforce: rev
+- Audi V8 quattro DTM: dash "shift-lights" → "no-lights"; rev
+- BMW M3 E46 GTR: rev; limiter
+- BMW M3 E46 GTR - Low Downforce: rev; limiter
+- Chevrolet Camaro GT4.R: rev
+- Chevrolet Corvette C5-R: rev
+- Chevrolet Corvette C5-R - Low Downforce: rev
+- Citroen DS3 RX: rev
+- Courage C60 Hybrid: rev
+- Courage C60 Hybrid - Low Downforce: rev
+- Dallara SP1: rev
+- Dallara SP1 - Low Downforce: rev
+- Formula Classic Gen4 Model1: dash "no-dash" → "no-lights"
+- Formula Classic Gen4 Model1 - Low Downforce: dash "no-dash" → "no-lights"
+- Formula Classic Gen4 Model2: dash "no-dash" → "no-lights"
+- Formula Classic Gen4 Model2 - Low Downforce: dash "no-dash" → "no-lights"
+- Formula Classic Gen4 Model3: dash "no-dash" → "no-lights"
+- Formula Trainer: dash "no-dash" → "no-lights"
+- Formula V10 Gen2: rev; limiter
+- Formula V10 Gen2 - Low Downforce: rev; limiter
+- Formula Vee Gen2: rev
+- Jaguar F-Type SVR Racing: rev
+- Ligier JS P4: limiter
+- Ligier JS2 R: limiter
+- Lola B05/40 Turbo: rev
+- Lola B05/40 Turbo - Low Downforce: rev
+- Lola B05/40 V8: rev
+- Lola B05/40 V8 - Low Downforce: rev
+- Maserati MC12 GT1: rev
+- Maserati MC12 GT1 - Low Downforce: rev
+- McLaren 720S GT3 Evo: rev; limiter
+- McLaren 720S GT3 Evo - Low Downforce: rev; limiter
+- McLaren F1 GTR: rev
+- McLaren F1 GTR - Low Downforce: rev
+- McLaren Honda MP4/5: dash "no-cockpit" → "shift-lights"; rev
+- MetalMoro MRX Duratec Turbo P2: rev
+- Milano GT36: rev
+- Milano GT36 - Low Downforce: rev
+- Porsche 911 GT3 Cup: rev
+- Porsche 911 GT3 Cup 3.8: rev
+- Porsche 911 GT3 Cup 4.0: rev
+- Porsche 911 GT3 R: rev
+- Porsche 911 RSR 1974: rev
+- Porsche 911 RSR GTE: rev
+- Porsche 911 RSR GTE - Low Downforce: rev
+- Porsche 911 RSR SC: rev
+- Porsche 992 GT3 R: rev
+- Porsche 992 GT3 R - Low Downforce: rev
+- Porsche 996 GT3 RSR: rev
+- Porsche 996 GT3 RSR - Low Downforce: rev
+- Stock USA Gen3 LM: rev; limiter
+
 ## IRACING 2026.12.08.01 (update, 2026-12-09)
 
 **Added (1):** lamborghinitemerariogt3
